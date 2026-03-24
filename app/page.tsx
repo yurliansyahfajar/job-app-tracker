@@ -1,6 +1,9 @@
+
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import ImageTabs from "@/components/image-tabs";
 import Link from "next/link";
+
 
 export default function Home() {
   return (
@@ -27,6 +30,8 @@ export default function Home() {
             </div>
           </div>
         </section>
+        {/*Hero images Section*/}
+        <ImageTabs />
       </main>
     </div>
   );
